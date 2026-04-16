@@ -1,0 +1,14 @@
+{
+  "name": "anant/php-ses-email-php54",
+  "description": "Amazon SES email integration for legacy PHP 5.4 environment",
+  "require": {
+    "php": ">=5.4.31",
+    "aws/aws-sdk-php": "2.*",
+    "vlucas/phpdotenv": "^2.0"
+  },
+  "config": {
+    "platform": {
+      "php": "5.4.31"
+    }
+  }
+}
