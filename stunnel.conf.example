@@ -1,0 +1,4 @@
+[ses-smtp]
+client = yes
+accept = 127.0.0.1:2525
+connect = email-smtp.us-east-1.amazonaws.com:465
